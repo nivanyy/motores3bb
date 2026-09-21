@@ -64,9 +64,9 @@ MonoBehaviour:
       - rid: 8026737403946074119
       - rid: 8026737403946074120
       - rid: 8026737403946074121
-      - rid: 6437794892812386304
-      - rid: 6437794892812386305
-      - rid: 813542091364761613
+      - rid: 5350146991209840640
+      - rid: 5350146991209840641
+      - rid: 2626160516274847757
     m_RuntimeSettings:
       m_List: []
   m_AssetVersion: 10
@@ -99,7 +99,7 @@ MonoBehaviour:
   references:
     version: 2
     RefIds:
-    - rid: 813542091364761613
+    - rid: 2626160516274847757
       type: {class: WorldRenderPipelineResources, ns: UnityEngine.PathTracing.Core, asm: Unity.PathTracing.Runtime}
       data:
         _version: 3
@@ -222,12 +222,12 @@ MonoBehaviour:
       type: {class: UniversalRenderPipelineEditorAssets, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.Runtime}
       data:
         m_DefaultSettingsVolumeProfile: {fileID: 11400000, guid: eda47df5b85f4f249abf7abd73db2cb2, type: 2}
-    - rid: 6437794892812386304
+    - rid: 5350146991209840640
       type: {class: URPTerrainShaderSetting, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.Runtime}
       data:
         m_Version: 0
         m_IncludeTerrainShaders: 1
-    - rid: 6437794892812386305
+    - rid: 5350146991209840641
       type: {class: UniversalRenderPipelineRuntimeTerrainShaders, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.Runtime}
       data:
         m_Version: 0
