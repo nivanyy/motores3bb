@@ -3,7 +3,7 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using Unity.Cinemachine;
 
-public class GeradorPlayer : MonoBehaviour
+public class PlayerSpawner : MonoBehaviour
 {
     [SerializeField] private PlayerInputManager inputManager;
     [SerializeField] private Transform spawnPointP1;
@@ -25,7 +25,6 @@ public class GeradorPlayer : MonoBehaviour
     {
         if (inputManager == null || inputManager.playerPrefab == null) return;
 
-        // Player 1
         PlayerInput p1 = inputManager.JoinPlayer(
             playerIndex: 0,
             splitScreenIndex: -1,
@@ -33,7 +32,6 @@ public class GeradorPlayer : MonoBehaviour
             pairWithDevice: Keyboard.current
         );
 
-        // Player 2
         PlayerInput p2 = inputManager.JoinPlayer(
             playerIndex: 1,
             splitScreenIndex: -1,
@@ -55,8 +53,7 @@ public class GeradorPlayer : MonoBehaviour
             player.transform.rotation = spawn.rotation;
         }
 
-        // Atribui explicitamente o índice do jogador ao coletor
-        PlayerMoedaCollector collector = player.GetComponent<PlayerMoedaCollector>();
+        PlayerCoinCollector collector = player.GetComponent<PlayerCoinCollector>();
         if (collector != null)
         {
             collector.playerIndex = index;
@@ -93,7 +90,7 @@ public class GeradorPlayer : MonoBehaviour
             Pickup[] estrelas = FindObjectsByType<Pickup>(FindObjectsSortMode.None);
             GameManager.Instance.totalEstrelasNaCena = estrelas.Length;
 
-            Debug.Log($"[SISTEMA] Estrelas encontradas na cena: {estrelas.Length}");
+            Debug.Log($"[SPAWNER] Total de estrelas localizadas no mapa: {estrelas.Length}");
         }
     }
 }

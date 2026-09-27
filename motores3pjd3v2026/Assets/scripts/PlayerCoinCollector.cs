@@ -3,7 +3,7 @@ using StarterAssets;
 using UnityEngine.InputSystem;
 using System.Collections.Generic;
 
-public class PlayerMoedaCollector : MonoBehaviour
+public class PlayerCoinCollector : MonoBehaviour
 {
     public int playerIndex = -1; 
 
@@ -52,23 +52,21 @@ public class PlayerMoedaCollector : MonoBehaviour
     {
         if (item == null) return;
 
-        // Evita processar a mesma moeda ou estrela duas vezes
         if (objetosProcessados.Contains(item)) return;
 
         ObterPlayerIndex();
 
-        // 1. MOEDA: Velocidade
         if (item.CompareTag("Moeda"))
         {
             objetosProcessados.Add(item);
             moedaCount++;
             
             AumentarVelocidade();
+            // CORRIGIDO: Voltou a chamar PlayerObserverManager
             PlayerObserverManager.NotifyMoedaCollected(playerIndex >= 0 ? playerIndex : 0);
             
             Destroy(item);
         }
-        // 2. ESTRELA: Vitória
         else
         {
             Pickup pickup = item.GetComponent<Pickup>();
