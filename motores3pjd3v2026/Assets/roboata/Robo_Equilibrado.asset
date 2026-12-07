@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 513d1b5acded21e41ab4277ba9572502, type: 3}
+  m_Name: Robo_Equilibrado
+  m_EditorClassIdentifier: Assembly-CSharp::RoboData
+  nomeRobo: Nivany
+  descricao: 
+  prefabRobo: {fileID: 3616565383116500326, guid: 21f499aeee0d8d241aea39ce8d9063d6, type: 3}
+  materialPrimario: {fileID: 2100000, guid: 9ee6814600c7faf42b5b851cabcbcf55, type: 2}
+  materialSecundario: {fileID: 2100000, guid: 6d3086577e86d9846ba694ff046136fc, type: 2}
+  velocidadeBase: 8
+  massa: 1.5
+  escala: 1
+  forcaEmpurraoBase: 15
+  alcanceEmpurrao: 3.5
+  tempoRecargaEmpurrao: 2.5
