@@ -333,8 +333,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CoinSpawner
   prefabMoeda: {fileID: 6792717762138002857, guid: d51c0ea86810fc642b806185d536fd48, type: 3}
-  intervaloSpawn: 3
-  maxMoedasNaArena: 10
+  intervaloSpawn: 1.25
+  maxMoedasNaArena: 5
   limitesArenaXZ: {x: 11.5, y: 6}
   alturaSpawn: 2
 --- !u!4 &354746480
@@ -953,8 +953,8 @@ Transform:
   m_GameObject: {fileID: 1976805201}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 26.756706, y: 2.5865505, z: 14.608503}
+  m_LocalPosition: {x: 5.2394, y: 0, z: 0}
+  m_LocalScale: {x: 37.234634, y: 3.5994437, z: 20.329193}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 252863701}
